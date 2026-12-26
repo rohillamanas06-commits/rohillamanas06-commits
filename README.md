@@ -11,7 +11,7 @@
   <a href="https://www.instagram.com/manas_rohilla_" target="_blank"><img src="./icons/instagram.svg" alt="Instagram" width="20" height="20" /></a> &nbsp;
   <a href="https://peerlist.io/manas_peers" target="_blank"><img src="./icons/peerlist.svg" alt="Peerlist" width="20" height="20" /></a> &nbsp;
   <a href="https://substack.com/@manas20" target="_blank"><img src="./icons/substack.svg" alt="Substack" width="20" height="20" /></a> &nbsp;
-  <a href="https://dribbble.com/manas-rohilla" target="_blank"><img src="./icons/dribbble.svg" alt="Dribbble" width="20" height="20" /></a> &nbsp;
+  <a href="https://leetcode.com/u/manas-rohilla" target="_blank"><img src="./icons/leetcode.svg" alt="Leetcode" width="20" height="20" /></a> &nbsp;
   <a href="https://www.producthunt.com/@manas_rohilla_" target="_blank"><img src="./icons/producthunt.svg" alt="Product Hunt" width="20" height="20" /></a> &nbsp;
   <a href="https://www.reddit.com/user/ApexYK" target="_blank"><img src="./icons/reddit.svg" alt="Reddit" width="20" height="20" /></a>
 </p>
